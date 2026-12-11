@@ -1,3 +1,12 @@
+---
+report: 84
+title: SolidWorks Automation Skill 深度研究：验证优先的桌面 CAD 自动化基础设施
+date: 2026-12-12
+tags: [solidworks, cad, automation, mcp, agents, python, com, architecture]
+summary: 深度研究 wzyn20051216/solidworks-automation-skill——以「Tool success ≠ Task success」为核心信条的三级验证边界、多后端路由与精确 blocked 声明、三个平级入口，以及工程诚信度异常高的能力等级制。
+math: false
+---
+
 # SolidWorks Automation Skill 项目研究报告
 
 > 研究对象：`github.com/wzyn20051216/solidworks-automation-skill`
